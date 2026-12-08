@@ -1,0 +1,6 @@
+{
+  "name": "Mandarin Kita — Bab 1–3",
+  "description": "Web pembelajaran interaktif Bahasa Mandarin untuk Bab 1 (Sapaan & Angka 1–30), Bab 2 (Hobi), dan Bab 3 (Perkenalan Diri) lengkap dengan audio pelafalan, latihan menulis Hanzi, dan kuis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
